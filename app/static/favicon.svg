@@ -1,0 +1,11 @@
+<!--
+  OpenPhotos | Maintainer: OpenPhotos contributors | Updated: 2026-12-03
+  Application icon.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#1a73e8"/>
+  <g transform="translate(32 32)">
+    <path d="M0-22C10-22 12-10 4-4 12 4 22 8 16 18 8 24-4 14-4 4-14 12-24 6-18-4-12-12-2-8 0-22Z" fill="#fff" opacity=".95"/>
+    <circle r="5" fill="#1a73e8"/>
+  </g>
+</svg>

@@ -1,0 +1,3 @@
+# OpenPhotos | Maintainer: OpenPhotos contributors | Updated: 2026-12-03
+# Image decoding and thumbnail dependency.
+Pillow>=10.0.0

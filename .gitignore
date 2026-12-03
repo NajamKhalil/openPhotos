@@ -1,0 +1,19 @@
+# OpenPhotos | Maintainer: OpenPhotos contributors | Updated: 2026-12-03
+# Private library data, credentials and generated files.
+data/
+__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+*.log
+*.pem
+*.key
+.idea/
+.vscode/
